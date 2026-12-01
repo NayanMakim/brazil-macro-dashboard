@@ -1,0 +1,52 @@
+name: Refresh Brazil dashboard
+
+on:
+  schedule:
+    # GitHub cron runs in UTC. Brasília = UTC-3.
+    - cron: "17 13 * * *"   # 10:17 Brasília – after IBGE/BCB 09:00 releases
+    - cron: "17 17 * * *"   # 14:17 Brasília – after the day's PTAX closing rate (~13:10)
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch data, run checks, build dashboard
+        id: refresh
+        continue-on-error: true
+        run: python scripts/refresh.py
+
+      - name: Commit updated data, log and dashboard
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs logs
+          git commit -m "Data refresh $(date -u '+%Y-%m-%d %H:%M UTC')" || echo "Nothing to commit"
+          git push
+
+      - name: Show run log
+        run: cat logs/last_run.txt
+
+      - name: Fail the job if any series failed
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::One or more series failed to refresh – see logs/last_run.txt"
+          exit 1
