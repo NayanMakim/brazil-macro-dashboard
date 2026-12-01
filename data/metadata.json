@@ -1,0 +1,58 @@
+{
+  "this_run_utc": "2026-12-01 01:39 UTC",
+  "this_run_brt": "30 Nov 2026, 22:39 Brasília",
+  "this_run_all_ok": true,
+  "last_success_utc": "2026-12-01 01:39 UTC",
+  "last_success_brt": "30 Nov 2026, 22:39 Brasília",
+  "series": {
+    "ipca": {
+      "ok": true,
+      "rows": 154,
+      "latest_obs": "2026-10-01",
+      "error": "",
+      "source": "IBGE – IPCA, SIDRA table 1737 (vars 63, 2265)"
+    },
+    "selic": {
+      "ok": true,
+      "rows": 4352,
+      "latest_obs": "2026-11-30",
+      "error": "",
+      "source": "Banco Central do Brasil – SGS 432 (Copom Selic target)"
+    },
+    "ptax": {
+      "ok": true,
+      "rows": 2987,
+      "latest_obs": "2026-11-30",
+      "error": "",
+      "source": "Banco Central do Brasil – SGS 1 (PTAX USD, sell)"
+    },
+    "ibcbr": {
+      "ok": true,
+      "rows": 105,
+      "latest_obs": "2026-09-01",
+      "error": "",
+      "source": "Banco Central do Brasil – SGS 24364 (IBC-Br, seasonally adjusted)"
+    },
+    "gdp": {
+      "ok": true,
+      "rows": 122,
+      "latest_obs": "2026-04-01",
+      "error": "",
+      "source": "IBGE – Quarterly National Accounts, SIDRA table 5932 (vars 6561, 6564)"
+    },
+    "unemployment": {
+      "ok": true,
+      "rows": 154,
+      "latest_obs": "2026-10-01",
+      "error": "",
+      "source": "IBGE – PNAD Contínua, SIDRA table 6381 (var 4099)"
+    },
+    "reserves": {
+      "ok": true,
+      "rows": 2986,
+      "latest_obs": "2026-11-27",
+      "error": "",
+      "source": "Banco Central do Brasil – SGS 13621 (international reserves, total, daily)"
+    }
+  }
+}
