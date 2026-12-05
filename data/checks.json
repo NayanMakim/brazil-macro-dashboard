@@ -37,7 +37,7 @@
   },
   {
     "check": "Selic target (SGS 432) vs latest Copom statement",
-    "observation": "2026-12-04",
+    "observation": "2026-12-05",
     "dashboard_value": 13.75,
     "reference_value": 13.75,
     "reference_source": "Copom statement: 282ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",
