@@ -1,9 +1,9 @@
 {
-  "this_run_utc": "2026-12-05 23:14 UTC",
-  "this_run_brt": "05 Dec 2026, 20:14 Brasília",
+  "this_run_utc": "2026-12-06 21:16 UTC",
+  "this_run_brt": "06 Dec 2026, 18:16 Brasília",
   "this_run_all_ok": true,
-  "last_success_utc": "2026-12-05 23:14 UTC",
-  "last_success_brt": "05 Dec 2026, 20:14 Brasília",
+  "last_success_utc": "2026-12-06 21:16 UTC",
+  "last_success_brt": "06 Dec 2026, 18:16 Brasília",
   "series": {
     "ipca": {
       "ok": true,
@@ -14,8 +14,8 @@
     },
     "selic": {
       "ok": true,
-      "rows": 4357,
-      "latest_obs": "2026-12-05",
+      "rows": 4358,
+      "latest_obs": "2026-12-06",
       "error": "",
       "source": "Banco Central do Brasil – SGS 432 (Copom Selic target)"
     },
