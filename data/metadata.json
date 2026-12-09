@@ -1,9 +1,9 @@
 {
-  "this_run_utc": "2026-12-09 00:04 UTC",
-  "this_run_brt": "08 Dec 2026, 21:04 Brasília",
+  "this_run_utc": "2026-12-09 02:36 UTC",
+  "this_run_brt": "08 Dec 2026, 23:36 Brasília",
   "this_run_all_ok": true,
-  "last_success_utc": "2026-12-09 00:04 UTC",
-  "last_success_brt": "08 Dec 2026, 21:04 Brasília",
+  "last_success_utc": "2026-12-09 02:36 UTC",
+  "last_success_brt": "08 Dec 2026, 23:36 Brasília",
   "series": {
     "ipca": {
       "ok": true,
