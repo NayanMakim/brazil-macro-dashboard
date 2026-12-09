@@ -1,9 +1,9 @@
 {
-  "this_run_utc": "2026-12-08 05:41 UTC",
-  "this_run_brt": "08 Dec 2026, 02:41 Brasília",
+  "this_run_utc": "2026-12-09 00:04 UTC",
+  "this_run_brt": "08 Dec 2026, 21:04 Brasília",
   "this_run_all_ok": true,
-  "last_success_utc": "2026-12-08 05:41 UTC",
-  "last_success_brt": "08 Dec 2026, 02:41 Brasília",
+  "last_success_utc": "2026-12-09 00:04 UTC",
+  "last_success_brt": "08 Dec 2026, 21:04 Brasília",
   "series": {
     "ipca": {
       "ok": true,
@@ -49,8 +49,8 @@
     },
     "reserves": {
       "ok": true,
-      "rows": 2991,
-      "latest_obs": "2026-12-04",
+      "rows": 2992,
+      "latest_obs": "2026-12-07",
       "error": "",
       "source": "Banco Central do Brasil – SGS 13621 (international reserves, total, daily)"
     }
