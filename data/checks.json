@@ -1,18 +1,18 @@
 [
   {
     "check": "IPCA 12m (IBGE) vs BCB SGS 13522",
-    "observation": "2026-10",
-    "dashboard_value": 4.63,
-    "reference_value": 4.63,
+    "observation": "2026-11",
+    "dashboard_value": 4.82,
+    "reference_value": 4.82,
     "reference_source": "BCB SGS 13522",
     "tolerance": 0.005,
     "result": "PASS"
   },
   {
     "check": "IPCA 12m recomputed from 12 monthly rates",
-    "observation": "2026-10",
-    "dashboard_value": 4.63,
-    "reference_value": 4.63,
+    "observation": "2026-11",
+    "dashboard_value": 4.82,
+    "reference_value": 4.82,
     "reference_source": "IBGE SIDRA 1737 v2265",
     "tolerance": 0.02,
     "result": "PASS"
@@ -28,16 +28,16 @@
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",
-    "observation": "2026-12-10",
-    "dashboard_value": 5.7344,
-    "reference_value": 5.7344,
+    "observation": "2026-12-11",
+    "dashboard_value": 5.7407,
+    "reference_value": 5.7407,
     "reference_source": "BCB Olinda PTAX API",
     "tolerance": 5e-05,
     "result": "PASS"
   },
   {
     "check": "Selic target (SGS 432) vs latest Copom statement",
-    "observation": "2026-12-11",
+    "observation": "2026-12-12",
     "dashboard_value": 13.75,
     "reference_value": 13.75,
     "reference_source": "Copom statement: 283ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",

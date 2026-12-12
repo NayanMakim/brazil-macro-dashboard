@@ -1,35 +1,35 @@
 {
-  "this_run_utc": "2026-12-11 08:32 UTC",
-  "this_run_brt": "11 Dec 2026, 05:32 Brasília",
-  "this_run_all_ok": false,
-  "last_success_utc": "2026-12-11 06:35 UTC",
-  "last_success_brt": "11 Dec 2026, 03:35 Brasília",
+  "this_run_utc": "2026-12-12 06:32 UTC",
+  "this_run_brt": "12 Dec 2026, 03:32 Brasília",
+  "this_run_all_ok": true,
+  "last_success_utc": "2026-12-12 06:32 UTC",
+  "last_success_brt": "12 Dec 2026, 03:32 Brasília",
   "series": {
     "ipca": {
       "ok": true,
-      "rows": 154,
-      "latest_obs": "2026-10-01",
+      "rows": 155,
+      "latest_obs": "2026-11-01",
       "error": "",
       "source": "IBGE – IPCA, SIDRA table 1737 (vars 63, 2265)"
     },
     "selic": {
       "ok": true,
-      "rows": 4363,
-      "latest_obs": "2026-12-11",
+      "rows": 4364,
+      "latest_obs": "2026-12-12",
       "error": "",
       "source": "Banco Central do Brasil – SGS 432 (Copom Selic target)"
     },
     "ptax": {
-      "ok": false,
-      "rows": 0,
-      "latest_obs": "2026-12-10",
-      "error": "GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal': '11/12/2026'} -> Expecting value: line 1 column 1 (char 0)",
+      "ok": true,
+      "rows": 2996,
+      "latest_obs": "2026-12-11",
+      "error": "",
       "source": "Banco Central do Brasil – SGS 1 (PTAX USD, sell)"
     },
     "ibcbr": {
       "ok": true,
-      "rows": 105,
-      "latest_obs": "2026-09-01",
+      "rows": 106,
+      "latest_obs": "2026-10-01",
       "error": "",
       "source": "Banco Central do Brasil – SGS 24364 (IBC-Br, seasonally adjusted)"
     },
@@ -49,8 +49,8 @@
     },
     "reserves": {
       "ok": true,
-      "rows": 2994,
-      "latest_obs": "2026-12-09",
+      "rows": 2995,
+      "latest_obs": "2026-12-10",
       "error": "",
       "source": "Banco Central do Brasil – SGS 13621 (international reserves, total, daily)"
     }

@@ -1,17 +1,15 @@
-[2026-12-11 08:32:24 UTC] Refresh started (Brasília 2026-12-11 05:32)
-[2026-12-11 08:32:25 UTC] OK    ipca          rows=  154 latest_obs=2026-10-01
-[2026-12-11 08:32:28 UTC] OK    selic         rows= 4363 latest_obs=2026-12-11
-[2026-12-11 08:32:58 UTC] FAIL  ptax          GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal': '11/12/2026'} -> Expecting value: line 1 column 1 (char 0)
-[2026-12-11 08:32:58 UTC] Traceback (most recent call last): |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 176, in refresh_all |     df = fn() |          ^^^^ |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 155, in <lambda> |     "ptax": (lambda: fetch_sgs(1), "Banco Central do Brasil – SGS 1 (PTAX USD, sell)", |                      ^^^^^^^^^^^^ | RuntimeError: GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal': '11/12/2026'} -> Expecting value: line 1 column 1 (char 0)
-[2026-12-11 08:32:58 UTC]       ptax: keeping previously saved data (ptax.csv)
-[2026-12-11 08:33:00 UTC] OK    ibcbr         rows=  105 latest_obs=2026-09-01
-[2026-12-11 08:33:00 UTC] OK    gdp           rows=  123 latest_obs=2026-07-01
-[2026-12-11 08:33:01 UTC] OK    unemployment  rows=  154 latest_obs=2026-10-01
-[2026-12-11 08:33:09 UTC] OK    reserves      rows= 2994 latest_obs=2026-12-09
-[2026-12-11 08:33:09 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-10] dashboard=4.63 reference=4.63
-[2026-12-11 08:33:09 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-10] dashboard=4.63 reference=4.63
-[2026-12-11 08:33:10 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
-[2026-12-11 08:33:11 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-10] dashboard=5.7344 reference=5.7344
-[2026-12-11 08:33:13 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-11] dashboard=13.75 reference=13.75
-[2026-12-11 08:33:13 UTC] Dashboard written: docs/index.html (7 charts)
-[2026-12-11 08:33:13 UTC] Refresh finished: PARTIAL FAILURE
+[2026-12-12 06:32:44 UTC] Refresh started (Brasília 2026-12-12 03:32)
+[2026-12-12 06:32:45 UTC] OK    ipca          rows=  155 latest_obs=2026-11-01
+[2026-12-12 06:32:54 UTC] OK    selic         rows= 4364 latest_obs=2026-12-12
+[2026-12-12 06:32:57 UTC] OK    ptax          rows= 2996 latest_obs=2026-12-11
+[2026-12-12 06:32:59 UTC] OK    ibcbr         rows=  106 latest_obs=2026-10-01
+[2026-12-12 06:33:00 UTC] OK    gdp           rows=  123 latest_obs=2026-07-01
+[2026-12-12 06:33:00 UTC] OK    unemployment  rows=  154 latest_obs=2026-10-01
+[2026-12-12 06:33:08 UTC] OK    reserves      rows= 2995 latest_obs=2026-12-10
+[2026-12-12 06:33:09 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-11] dashboard=4.82 reference=4.82
+[2026-12-12 06:33:09 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-11] dashboard=4.82 reference=4.82
+[2026-12-12 06:33:10 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
+[2026-12-12 06:33:10 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-11] dashboard=5.7407 reference=5.7407
+[2026-12-12 06:33:12 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-12] dashboard=13.75 reference=13.75
+[2026-12-12 06:33:12 UTC] Dashboard written: docs/index.html (7 charts)
+[2026-12-12 06:33:12 UTC] Refresh finished: SUCCESS
