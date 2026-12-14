@@ -1,12 +1,12 @@
 [
   {
-    "check": "IPCA 12m (IBGE) vs BCB SGS 13522",
-    "observation": "2026-11",
-    "dashboard_value": 4.82,
-    "reference_value": 4.82,
-    "reference_source": "BCB SGS 13522",
-    "tolerance": 0.005,
-    "result": "PASS"
+    "check": "IPCA vs SGS 13522",
+    "observation": "",
+    "dashboard_value": null,
+    "reference_value": null,
+    "reference_source": "",
+    "tolerance": null,
+    "result": "ERROR: GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados params={'formato': 'json', 'dataInicial': '01/09/2026', 'dataFinal"
   },
   {
     "check": "IPCA 12m recomputed from 12 monthly rates",
@@ -18,13 +18,13 @@
     "result": "PASS"
   },
   {
-    "check": "Unemployment (IBGE) vs BCB SGS 24369",
-    "observation": "2026-10",
-    "dashboard_value": 5.1,
-    "reference_value": 5.1,
-    "reference_source": "BCB SGS 24369",
-    "tolerance": 0.0001,
-    "result": "PASS"
+    "check": "Unemployment vs SGS 24369",
+    "observation": "",
+    "dashboard_value": null,
+    "reference_value": null,
+    "reference_source": "",
+    "tolerance": null,
+    "result": "ERROR: GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal"
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",

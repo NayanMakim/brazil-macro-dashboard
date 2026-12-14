@@ -174,3 +174,10 @@ run_utc,series,status,latest_obs,rows,error
 2026-12-14 04:23 UTC,gdp,OK,2026-07-01,123,
 2026-12-14 04:23 UTC,unemployment,OK,2026-10-01,154,
 2026-12-14 04:23 UTC,reserves,OK,2026-12-10,2995,
+2026-12-14 07:03 UTC,ipca,OK,2026-11-01,155,
+2026-12-14 07:03 UTC,selic,OK,2026-12-14,4366,
+2026-12-14 07:03 UTC,ptax,OK,2026-12-11,2996,
+2026-12-14 07:03 UTC,ibcbr,FAIL,2026-10-01,0,"GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados params={'formato': 'json', 'dataInicial': '01/01/2018', 'dataFinal': '31/12/2022'} -> 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial="
+2026-12-14 07:03 UTC,gdp,OK,2026-07-01,123,
+2026-12-14 07:03 UTC,unemployment,OK,2026-10-01,154,
+2026-12-14 07:03 UTC,reserves,FAIL,2026-12-10,0,"GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados params={'formato': 'json', 'dataInicial': '01/01/2015', 'dataFinal': '31/12/2019'} -> 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial="

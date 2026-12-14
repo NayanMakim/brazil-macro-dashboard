@@ -1,7 +1,7 @@
 {
-  "this_run_utc": "2026-12-14 04:23 UTC",
-  "this_run_brt": "14 Dec 2026, 01:23 Brasília",
-  "this_run_all_ok": true,
+  "this_run_utc": "2026-12-14 07:03 UTC",
+  "this_run_brt": "14 Dec 2026, 04:03 Brasília",
+  "this_run_all_ok": false,
   "last_success_utc": "2026-12-14 04:23 UTC",
   "last_success_brt": "14 Dec 2026, 01:23 Brasília",
   "series": {
@@ -27,10 +27,10 @@
       "source": "Banco Central do Brasil – SGS 1 (PTAX USD, sell)"
     },
     "ibcbr": {
-      "ok": true,
-      "rows": 106,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-10-01",
-      "error": "",
+      "error": "GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados params={'formato': 'json', 'dataInicial': '01/01/2018', 'dataFinal': '31/12/2022'} -> 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24364/dados?formato=json&dataInicial=",
       "source": "Banco Central do Brasil – SGS 24364 (IBC-Br, seasonally adjusted)"
     },
     "gdp": {
@@ -48,10 +48,10 @@
       "source": "IBGE – PNAD Contínua, SIDRA table 6381 (var 4099)"
     },
     "reserves": {
-      "ok": true,
-      "rows": 2995,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-12-10",
-      "error": "",
+      "error": "GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados params={'formato': 'json', 'dataInicial': '01/01/2015', 'dataFinal': '31/12/2019'} -> 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13621/dados?formato=json&dataInicial=",
       "source": "Banco Central do Brasil – SGS 13621 (international reserves, total, daily)"
     }
   }
