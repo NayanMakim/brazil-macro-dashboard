@@ -1,12 +1,12 @@
 [
   {
-    "check": "IPCA vs SGS 13522",
-    "observation": "",
-    "dashboard_value": null,
-    "reference_value": null,
-    "reference_source": "",
-    "tolerance": null,
-    "result": "ERROR: GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados params={'formato': 'json', 'dataInicial': '01/09/2026', 'dataFinal"
+    "check": "IPCA 12m (IBGE) vs BCB SGS 13522",
+    "observation": "2026-11",
+    "dashboard_value": 4.82,
+    "reference_value": 4.82,
+    "reference_source": "BCB SGS 13522",
+    "tolerance": 0.005,
+    "result": "PASS"
   },
   {
     "check": "IPCA 12m recomputed from 12 monthly rates",
@@ -18,26 +18,26 @@
     "result": "PASS"
   },
   {
-    "check": "Unemployment vs SGS 24369",
-    "observation": "",
-    "dashboard_value": null,
-    "reference_value": null,
-    "reference_source": "",
-    "tolerance": null,
-    "result": "ERROR: GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.24369/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal"
+    "check": "Unemployment (IBGE) vs BCB SGS 24369",
+    "observation": "2026-10",
+    "dashboard_value": 5.1,
+    "reference_value": 5.1,
+    "reference_source": "BCB SGS 24369",
+    "tolerance": 0.0001,
+    "result": "PASS"
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",
-    "observation": "2026-12-11",
-    "dashboard_value": 5.7407,
-    "reference_value": 5.7407,
+    "observation": "2026-12-14",
+    "dashboard_value": 5.7686,
+    "reference_value": 5.7686,
     "reference_source": "BCB Olinda PTAX API",
     "tolerance": 5e-05,
     "result": "PASS"
   },
   {
     "check": "Selic target (SGS 432) vs latest Copom statement",
-    "observation": "2026-12-14",
+    "observation": "2026-12-15",
     "dashboard_value": 13.75,
     "reference_value": 13.75,
     "reference_source": "Copom statement: 283ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",
