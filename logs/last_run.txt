@@ -1,15 +1,15 @@
-[2026-12-16 06:32:46 UTC] Refresh started (Brasília 2026-12-16 03:32)
-[2026-12-16 06:32:46 UTC] OK    ipca          rows=  155 latest_obs=2026-11-01
-[2026-12-16 06:32:49 UTC] OK    selic         rows= 4368 latest_obs=2026-12-16
-[2026-12-16 06:32:51 UTC] OK    ptax          rows= 2998 latest_obs=2026-12-15
-[2026-12-16 06:32:52 UTC] OK    ibcbr         rows=  106 latest_obs=2026-10-01
-[2026-12-16 06:32:53 UTC] OK    gdp           rows=  123 latest_obs=2026-07-01
-[2026-12-16 06:32:54 UTC] OK    unemployment  rows=  154 latest_obs=2026-10-01
-[2026-12-16 06:33:01 UTC] OK    reserves      rows= 2997 latest_obs=2026-12-14
-[2026-12-16 06:33:01 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-11] dashboard=4.82 reference=4.82
-[2026-12-16 06:33:01 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-11] dashboard=4.82 reference=4.82
-[2026-12-16 06:33:02 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
-[2026-12-16 06:33:03 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-15] dashboard=5.7868 reference=5.7868
-[2026-12-16 06:33:03 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-16] dashboard=13.75 reference=13.75
-[2026-12-16 06:33:03 UTC] Dashboard written: docs/index.html (7 charts)
-[2026-12-16 06:33:03 UTC] Refresh finished: SUCCESS
+[2026-12-16 08:03:50 UTC] Refresh started (Brasília 2026-12-16 05:03)
+[2026-12-16 08:03:51 UTC] OK    ipca          rows=  155 latest_obs=2026-11-01
+[2026-12-16 08:03:55 UTC] OK    selic         rows= 4368 latest_obs=2026-12-16
+[2026-12-16 08:03:57 UTC] OK    ptax          rows= 2998 latest_obs=2026-12-15
+[2026-12-16 08:03:59 UTC] OK    ibcbr         rows=  106 latest_obs=2026-10-01
+[2026-12-16 08:03:59 UTC] OK    gdp           rows=  123 latest_obs=2026-07-01
+[2026-12-16 08:04:00 UTC] OK    unemployment  rows=  154 latest_obs=2026-10-01
+[2026-12-16 08:04:09 UTC] OK    reserves      rows= 2997 latest_obs=2026-12-14
+[2026-12-16 08:04:10 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-11] dashboard=4.82 reference=4.82
+[2026-12-16 08:04:10 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-11] dashboard=4.82 reference=4.82
+[2026-12-16 08:04:10 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
+[2026-12-16 08:04:12 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-15] dashboard=5.7868 reference=5.7868
+[2026-12-16 08:04:13 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-16] dashboard=13.75 reference=13.75
+[2026-12-16 08:04:13 UTC] Dashboard written: docs/index.html (7 charts)
+[2026-12-16 08:04:13 UTC] Refresh finished: SUCCESS
