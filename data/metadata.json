@@ -1,9 +1,9 @@
 {
-  "this_run_utc": "2026-12-15 13:18 UTC",
-  "this_run_brt": "15 Dec 2026, 10:18 Brasília",
+  "this_run_utc": "2026-12-16 06:32 UTC",
+  "this_run_brt": "16 Dec 2026, 03:32 Brasília",
   "this_run_all_ok": true,
-  "last_success_utc": "2026-12-15 13:18 UTC",
-  "last_success_brt": "15 Dec 2026, 10:18 Brasília",
+  "last_success_utc": "2026-12-16 06:32 UTC",
+  "last_success_brt": "16 Dec 2026, 03:32 Brasília",
   "series": {
     "ipca": {
       "ok": true,
@@ -14,15 +14,15 @@
     },
     "selic": {
       "ok": true,
-      "rows": 4367,
-      "latest_obs": "2026-12-15",
+      "rows": 4368,
+      "latest_obs": "2026-12-16",
       "error": "",
       "source": "Banco Central do Brasil – SGS 432 (Copom Selic target)"
     },
     "ptax": {
       "ok": true,
-      "rows": 2997,
-      "latest_obs": "2026-12-14",
+      "rows": 2998,
+      "latest_obs": "2026-12-15",
       "error": "",
       "source": "Banco Central do Brasil – SGS 1 (PTAX USD, sell)"
     },
