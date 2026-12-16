@@ -28,9 +28,9 @@
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",
-    "observation": "2026-12-15",
-    "dashboard_value": 5.7868,
-    "reference_value": 5.7868,
+    "observation": "2026-12-16",
+    "dashboard_value": 5.7691,
+    "reference_value": 5.7691,
     "reference_source": "BCB Olinda PTAX API",
     "tolerance": 5e-05,
     "result": "PASS"
