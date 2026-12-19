@@ -1,7 +1,7 @@
 {
-  "this_run_utc": "2026-12-19 17:37 UTC",
-  "this_run_brt": "19 Dec 2026, 14:37 Brasília",
-  "this_run_all_ok": true,
+  "this_run_utc": "2026-12-19 20:15 UTC",
+  "this_run_brt": "19 Dec 2026, 17:15 Brasília",
+  "this_run_all_ok": false,
   "last_success_utc": "2026-12-19 17:37 UTC",
   "last_success_brt": "19 Dec 2026, 14:37 Brasília",
   "series": {
@@ -20,10 +20,10 @@
       "source": "Banco Central do Brasil – SGS 432 (Copom Selic target)"
     },
     "ptax": {
-      "ok": true,
-      "rows": 3001,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-12-18",
-      "error": "",
+      "error": "GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal': '19/12/2026'} -> Expecting value: line 1 column 1 (char 0)",
       "source": "Banco Central do Brasil – SGS 1 (PTAX USD, sell)"
     },
     "ibcbr": {
