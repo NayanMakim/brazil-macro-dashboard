@@ -265,3 +265,10 @@ run_utc,series,status,latest_obs,rows,error
 2026-12-19 20:15 UTC,gdp,OK,2026-07-01,123,
 2026-12-19 20:15 UTC,unemployment,OK,2026-10-01,154,
 2026-12-19 20:15 UTC,reserves,OK,2026-12-17,3000,
+2026-12-20 17:44 UTC,ipca,OK,2026-11-01,155,
+2026-12-20 17:44 UTC,selic,OK,2026-12-20,4372,
+2026-12-20 17:44 UTC,ptax,FAIL,2026-12-18,0,"GET failed after 4 tries: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados params={'formato': 'json', 'dataInicial': '01/01/2025', 'dataFinal': '20/12/2026'} -> Expecting value: line 1 column 1 (char 0)"
+2026-12-20 17:44 UTC,ibcbr,OK,2026-10-01,106,
+2026-12-20 17:44 UTC,gdp,OK,2026-07-01,123,
+2026-12-20 17:44 UTC,unemployment,OK,2026-10-01,154,
+2026-12-20 17:44 UTC,reserves,OK,2026-12-17,3000,
