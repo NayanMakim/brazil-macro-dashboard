@@ -1,15 +1,15 @@
 {
-  "this_run_utc": "2026-12-21 21:39 UTC",
-  "this_run_brt": "21 Dec 2026, 18:39 Brasília",
-  "this_run_all_ok": true,
+  "this_run_utc": "2026-12-21 23:34 UTC",
+  "this_run_brt": "21 Dec 2026, 20:34 Brasília",
+  "this_run_all_ok": false,
   "last_success_utc": "2026-12-21 21:39 UTC",
   "last_success_brt": "21 Dec 2026, 18:39 Brasília",
   "series": {
     "ipca": {
-      "ok": true,
-      "rows": 155,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-11-01",
-      "error": "",
+      "error": "GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612",
       "source": "IBGE – IPCA, SIDRA table 1737 (vars 63, 2265)"
     },
     "selic": {
@@ -34,17 +34,17 @@
       "source": "Banco Central do Brasil – SGS 24364 (IBC-Br, seasonally adjusted)"
     },
     "gdp": {
-      "ok": true,
-      "rows": 123,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-07-01",
-      "error": "",
+      "error": "GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707",
       "source": "IBGE – Quarterly National Accounts, SIDRA table 5932 (vars 6561, 6564)"
     },
     "unemployment": {
-      "ok": true,
-      "rows": 154,
+      "ok": false,
+      "rows": 0,
       "latest_obs": "2026-10-01",
-      "error": "",
+      "error": "GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612",
       "source": "IBGE – PNAD Contínua, SIDRA table 6381 (var 4099)"
     },
     "reserves": {
