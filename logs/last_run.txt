@@ -1,21 +1,15 @@
-[2026-12-21 23:34:32 UTC] Refresh started (Brasília 2026-12-21 20:34)
-[2026-12-21 23:34:52 UTC] FAIL  ipca          GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612
-[2026-12-21 23:34:52 UTC] Traceback (most recent call last): |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 176, in refresh_all |     df = fn() |          ^^^^ |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 128, in get_ipca |     s = fetch_sidra(f"/t/1737/n1/all/v/63,2265/p/201401-{TODAY:%Y%m}") |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | RuntimeError: GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612
-[2026-12-21 23:34:52 UTC]       ipca: keeping previously saved data (ipca.csv)
-[2026-12-21 23:34:54 UTC] OK    selic         rows= 4373 latest_obs=2026-12-21
-[2026-12-21 23:35:00 UTC] OK    ptax          rows= 3002 latest_obs=2026-12-21
-[2026-12-21 23:35:01 UTC] OK    ibcbr         rows=  106 latest_obs=2026-10-01
-[2026-12-21 23:35:21 UTC] FAIL  gdp           GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707
-[2026-12-21 23:35:21 UTC] Traceback (most recent call last): |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 176, in refresh_all |     df = fn() |          ^^^^ |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 142, in get_gdp |     s = fetch_sidra("/t/5932/n1/all/v/6561,6564/p/all/c11255/90707") |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | RuntimeError: GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707
-[2026-12-21 23:35:21 UTC]       gdp: keeping previously saved data (gdp.csv)
-[2026-12-21 23:35:41 UTC] FAIL  unemployment  GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612
-[2026-12-21 23:35:41 UTC] Traceback (most recent call last): |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 176, in refresh_all |     df = fn() |          ^^^^ |   File "/home/runner/work/brazil-macro-dashboard/brazil-macro-dashboard/scripts/refresh.py", line 136, in get_unemployment |     s = fetch_sidra(f"/t/6381/n1/all/v/4099/p/201401-{TODAY:%Y%m}") |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | RuntimeError: GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612
-[2026-12-21 23:35:41 UTC]       unemployment: keeping previously saved data (unemployment.csv)
-[2026-12-21 23:35:47 UTC] OK    reserves      rows= 3001 latest_obs=2026-12-18
-[2026-12-21 23:35:47 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-11] dashboard=4.82 reference=4.82
-[2026-12-21 23:35:47 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-11] dashboard=4.82 reference=4.82
-[2026-12-21 23:35:48 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
-[2026-12-21 23:35:48 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-21] dashboard=5.6759 reference=5.6759
-[2026-12-21 23:35:49 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-21] dashboard=13.75 reference=13.75
-[2026-12-21 23:35:49 UTC] Dashboard written: docs/index.html (7 charts)
-[2026-12-21 23:35:49 UTC] Refresh finished: PARTIAL FAILURE
+[2026-12-22 19:54:35 UTC] Refresh started (Brasília 2026-12-22 16:54)
+[2026-12-22 19:54:36 UTC] OK    ipca          rows=  155 latest_obs=2026-11-01
+[2026-12-22 19:54:39 UTC] OK    selic         rows= 4374 latest_obs=2026-12-22
+[2026-12-22 19:54:41 UTC] OK    ptax          rows= 3003 latest_obs=2026-12-22
+[2026-12-22 19:54:42 UTC] OK    ibcbr         rows=  106 latest_obs=2026-10-01
+[2026-12-22 19:54:43 UTC] OK    gdp           rows=  123 latest_obs=2026-07-01
+[2026-12-22 19:54:44 UTC] OK    unemployment  rows=  154 latest_obs=2026-10-01
+[2026-12-22 19:54:52 UTC] OK    reserves      rows= 3002 latest_obs=2026-12-21
+[2026-12-22 19:54:52 UTC] CHECK PASS  IPCA 12m (IBGE) vs BCB SGS 13522 [2026-11] dashboard=4.82 reference=4.82
+[2026-12-22 19:54:52 UTC] CHECK PASS  IPCA 12m recomputed from 12 monthly rates [2026-11] dashboard=4.82 reference=4.82
+[2026-12-22 19:54:53 UTC] CHECK PASS  Unemployment (IBGE) vs BCB SGS 24369 [2026-10] dashboard=5.1 reference=5.1
+[2026-12-22 19:54:54 UTC] CHECK PASS  PTAX sell (SGS 1) vs BCB PTAX service [2026-12-22] dashboard=5.6635 reference=5.6635
+[2026-12-22 19:54:55 UTC] CHECK PASS  Selic target (SGS 432) vs latest Copom statement [2026-12-22] dashboard=13.75 reference=13.75
+[2026-12-22 19:54:55 UTC] Dashboard written: docs/index.html (7 charts)
+[2026-12-22 19:54:55 UTC] Refresh finished: SUCCESS
