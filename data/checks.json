@@ -28,16 +28,16 @@
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",
-    "observation": "2026-12-22",
-    "dashboard_value": 5.6635,
-    "reference_value": 5.6635,
+    "observation": "2026-12-23",
+    "dashboard_value": 5.6568,
+    "reference_value": 5.6568,
     "reference_source": "BCB Olinda PTAX API",
     "tolerance": 5e-05,
     "result": "PASS"
   },
   {
     "check": "Selic target (SGS 432) vs latest Copom statement",
-    "observation": "2026-12-22",
+    "observation": "2026-12-23",
     "dashboard_value": 13.75,
     "reference_value": 13.75,
     "reference_source": "Copom statement: 283ª reunião - Copom mantém a taxa Selic em 13,75% a.a.",
