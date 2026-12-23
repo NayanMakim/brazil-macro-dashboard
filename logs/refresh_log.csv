@@ -314,3 +314,10 @@ run_utc,series,status,latest_obs,rows,error
 2026-12-23 19:35 UTC,gdp,OK,2026-07-01,123,
 2026-12-23 19:35 UTC,unemployment,OK,2026-10-01,154,
 2026-12-23 19:35 UTC,reserves,OK,2026-12-22,3003,
+2026-12-23 21:56 UTC,ipca,FAIL,2026-11-01,0,"GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63,2265/p/201401-202612"
+2026-12-23 21:56 UTC,selic,OK,2026-12-23,4375,
+2026-12-23 21:56 UTC,ptax,OK,2026-12-23,3004,
+2026-12-23 21:56 UTC,ibcbr,OK,2026-10-01,106,
+2026-12-23 21:56 UTC,gdp,FAIL,2026-07-01,0,"GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/all/c11255/90707"
+2026-12-23 21:56 UTC,unemployment,FAIL,2026-10-01,0,GET failed after 4 tries: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612 params=None -> 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/201401-202612
+2026-12-23 21:56 UTC,reserves,OK,2026-12-22,3003,
