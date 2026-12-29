@@ -19,18 +19,18 @@
   },
   {
     "check": "Unemployment (IBGE) vs BCB SGS 24369",
-    "observation": "2026-10",
-    "dashboard_value": 5.1,
-    "reference_value": 5.1,
+    "observation": "2026-11",
+    "dashboard_value": 5.0,
+    "reference_value": 5.0,
     "reference_source": "BCB SGS 24369",
     "tolerance": 0.0001,
     "result": "PASS"
   },
   {
     "check": "PTAX sell (SGS 1) vs BCB PTAX service",
-    "observation": "2026-12-28",
-    "dashboard_value": 5.6691,
-    "reference_value": 5.6691,
+    "observation": "2026-12-29",
+    "dashboard_value": 5.6797,
+    "reference_value": 5.6797,
     "reference_source": "BCB Olinda PTAX API",
     "tolerance": 5e-05,
     "result": "PASS"
