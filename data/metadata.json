@@ -1,9 +1,9 @@
 {
-  "this_run_utc": "2027-01-01 20:51 UTC",
-  "this_run_brt": "01 Jan 2027, 17:51 Brasília",
+  "this_run_utc": "2027-01-01 22:44 UTC",
+  "this_run_brt": "01 Jan 2027, 19:44 Brasília",
   "this_run_all_ok": true,
-  "last_success_utc": "2027-01-01 20:51 UTC",
-  "last_success_brt": "01 Jan 2027, 17:51 Brasília",
+  "last_success_utc": "2027-01-01 22:44 UTC",
+  "last_success_brt": "01 Jan 2027, 19:44 Brasília",
   "series": {
     "ipca": {
       "ok": true,
